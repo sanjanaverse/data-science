@@ -25,3 +25,10 @@ __pycache__/
 # EEG recording file formats (EDF = PhysioNet raw files, FIF = MNE's own format)
 *.edf
 *.fif
+
+# Project 4 raw GEO downloads: large, and load_gse() re-downloads them
+04-autism-gene-expression/data/raw/
+
+# Compressed downloads and GEO SOFT text files (the format GEO datasets come in)
+*.gz
+*.soft
