@@ -1,0 +1,8 @@
+mne<1.14  # 1.14 removes the "standard_1005" montage name used in src/data_loader.py
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+scikit-learn
+ipykernel

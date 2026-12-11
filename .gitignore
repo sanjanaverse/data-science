@@ -18,3 +18,17 @@ __pycache__/
 
 # Project 2 train/test CSVs: recreated by running notebooks/02_preprocessing.ipynb
 02-diabetes-risk-prediction/data/processed/*.csv
+
+# Project 3 EEG data: large files that load_subject() re-downloads from PhysioNet
+03-eeg-motor-imagery/data/
+
+# EEG recording file formats (EDF = PhysioNet raw files, FIF = MNE's own format)
+*.edf
+*.fif
+
+# Project 4 raw GEO downloads: large, and load_gse() re-downloads them
+04-autism-gene-expression/data/raw/
+
+# Compressed downloads and GEO SOFT text files (the format GEO datasets come in)
+*.gz
+*.soft

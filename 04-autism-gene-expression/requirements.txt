@@ -1,0 +1,10 @@
+GEOparse
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+seaborn
+scikit-learn
+gseapy
+ipykernel
